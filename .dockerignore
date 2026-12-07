@@ -1,0 +1,16 @@
+.git
+**/.git
+**/node_modules
+**/.venv
+**/venv
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/dist
+**/coverage
+**/.env
+**/.env.*
+**/*.log
+.codex
+.agents
+.aws

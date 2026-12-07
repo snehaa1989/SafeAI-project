@@ -1,0 +1,7 @@
+# Paths are relative to the repository root build context.
+**
+!backend/
+!backend/*.py
+!backend/requirements.txt
+!data/
+!data/service-usage.json
