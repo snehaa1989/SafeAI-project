@@ -106,7 +106,7 @@ local clone outside OneDrive (for example `C:/src/opspulse`) and run the same co
 Verification uses byte-identical source inputs copied outside the synced folder;
 no source or dataset contents are changed to address this host filesystem issue.
 
-### Container verification (6–7 December 2026)
+### Container verification
 
 Executed `docker compose up --build` with Docker Desktop's Linux engine using
 the identical build inputs outside OneDrive. Both images built successfully and
@@ -507,7 +507,7 @@ npm run build
 | Frontend build/rendering | Production build passed in Docker; browser rendering and filtering verified |
 | Docker Compose startup | Both containers healthy; live API and browser checks passed (see Container verification) |
 
-Latest full run (7 December 2026): Python 3.12.13, pytest 9.2.0; 43 passed in 0.97 seconds.
+Latest full run : Python 3.12.13, pytest 9.2.0; 43 passed in 0.97 seconds.
 One Starlette deprecation warning concerns its HTTPX TestClient adapter; no test
 failed. Review added two regression cases and fixed floating-point threshold
 roundoff; existing expected values were not changed to obtain this result.
